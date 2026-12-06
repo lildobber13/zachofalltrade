@@ -6,17 +6,17 @@ A single-file retro desktop portfolio. No build step, no dependencies. Open `ind
 
 | Folder | Opens |
 |---|---|
-| Forg3d | https://forg3d.lovable.app |
-| ghstwrtr | https://ghstwrtr.lovable.app |
-| MotionDeck Studio | https://motiondeckstudio.lovable.app |
+| Forg3d | https://printpal.zachofalltrade.com |
+| ghstwrtr | https://ghstwrtr.zachofalltrade.com |
+| MotionDeck Studio | https://motiondeck.zachofalltrade.com |
 | Never Ending Backlog | https://neverendingbacklog.com |
-| Studworkz | https://studworkz.lovable.app |
-| Nerdroom | https://nerdroom.lovable.app |
-| No Memory Of This Game | https://nmotg.lovable.app |
+| Studworkz | https://studworkz.zachofalltrade.com |
+| Nerdroom | https://nerdroom.zachofalltrade.com |
+| No Memory Of This Game | https://nmotg.zachofalltrade.com |
 | Passinote | https://passinote.com |
-| Fatemold | https://fatemold.lovable.app |
-| Speedr | https://speedr.lovable.app |
-| Onlyline | https://onlyline.lovable.app |
+| Fatemold | https://fatemold.zachofalltrade.com |
+| Speedr | https://speedr.zachofalltrade.com |
+| Onlyline | https://onlyline.zachofalltrade.com |
 | AI Adoption Network | https://aiadoptionnetwork.com |
 
 Descriptions live in `CONFIG.apps` and appear in each app folder as `README.txt`. Each app has its own pixel icon (`app_<id>` in `tools/make_icons.py`).
@@ -34,7 +34,7 @@ Each app appears as a folder in Applications (and in Start > Programs > Applicat
 `CONFIG.documents` holds the text files in My Documents. Set `CONFIG.resumePdfUrl` (for example `/resume.pdf`) to add a real Resume.pdf, and use `CONFIG.links` for LinkedIn, GitHub and similar shortcuts. The About Me and Resume text shipped here is placeholder copy built from a few basics. Edit it.
 
 ## The /apps/... URLs (GitHub Pages)
-Each app has a small redirect page at `apps/<id>/index.html` that forwards to its Lovable address, so `zachofalltrade.com/apps/<id>` works on GitHub Pages. To add an app, add an entry to `CONFIG.apps` and create a matching redirect page (copy any existing one and change the target). To point an app at a custom domain later, change the target in its redirect page.
+Each app has a small redirect page at `apps/<id>/index.html` that forwards to its live domain or subdomain, so `zachofalltrade.com/apps/<id>` works on GitHub Pages. To add an app, add an entry to `CONFIG.apps` and create a matching redirect page (copy any existing one and change the target). To point an app at a custom domain later, change the target in its redirect page.
 
 ## Screen size
 The whole interface scales up on large screens (125% from 1000px wide, 150% from 1600px wide) so it feels like an older, lower resolution display. Visitors can change it from right-click on the desktop, then Display Settings. You can also force a size with `?scale=1.5` in the URL.
